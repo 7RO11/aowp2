@@ -25,6 +25,9 @@ import NavBar from '@/components/NavBar.vue'
     User footl3ssgecko on the Project Rubi-Ka Discord server. I am not officially involved with
     Anarchy Online, Funcom, or the Project Rubi-Ka development team.
   </p>
+  <p>
+    <a href="https://github.com/7RO11/aowp2" target="blank">Source control</a>
+  </p>
 </template>
 
 <style scoped></style>

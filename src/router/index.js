@@ -4,6 +4,8 @@ import HomePage from '@/pages/HomePage.vue'
 import ItemPage from '@/pages/ItemPage.vue'
 import NotFound from '@/pages/NotFound.vue'
 import SearchPage from '@/pages/SearchPage.vue'
+import SupportTablePage from '@/pages/SupportTablePage.vue'
+import WindexPage from '@/pages/WindexPage.vue'
 import { createRouter, createWebHistory } from 'vue-router'
 
 const router = createRouter({
@@ -11,6 +13,8 @@ const router = createRouter({
   routes: [
     { path: '/', component: HomePage },
     { path: '/about', component: AboutPage },
+    { path: '/index', component: WindexPage },
+    { path: '/support', component: SupportTablePage },
     { path: '/search/:searchOption', component: SearchPage },
     { path: '/filter/:filterOption', component: FilterPage },
     { path: '/item/:itemId', component: ItemPage },

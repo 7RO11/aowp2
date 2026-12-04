@@ -39,7 +39,11 @@ watch(
   </h2>
   <h3>{{ item.description }}</h3>
   <h3 v-if="item.proc">{{ item.proc }}</h3>
-  <h3>[{{ item.IsNodrop ? 'NODROP' : 'YESDROP' }}] [{{ parseExpacShorthand(item.expansion) }}]</h3>
+  <h3>
+    [{{ item.IsNodrop ? 'NODROP' : 'YESDROP' }}] [{{ parseExpacShorthand(item.expansion) }}] [{{
+      item.isRollable ? 'YESROLL' : 'NOROLL'
+    }}]
+  </h3>
   <h3>{{ parseDropsShorthand(item.from) }}</h3>
   <table>
     <tbody :key="route.params">
@@ -87,11 +91,11 @@ watch(
         <td>Range</td>
         <td>{{ item.range }}m</td>
       </tr>
-      <tr v-if="item.clip !== '0'">
+      <tr v-if="item.clip">
         <td>Magazine Size</td>
         <td>{{ item.clip }}</td>
       </tr>
-      <tr v-if="item.ammo !== '0'">
+      <tr v-if="item.ammo">
         <td>Ammunition Type</td>
         <td>{{ item.ammo }}</td>
       </tr>
@@ -106,6 +110,10 @@ watch(
       <tr>
         <td>Maximum Beneficial Skill</td>
         <td>{{ item.maximumBeneficialSkill }}</td>
+      </tr>
+      <tr>
+        <td>Initiative Skill</td>
+        <td>{{ item.initiative }}</td>
       </tr>
       <tr>
         <td>Item Slot</td>

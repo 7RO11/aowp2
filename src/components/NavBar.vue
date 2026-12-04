@@ -13,6 +13,7 @@ const isLargeScreen = useMediaQuery('(min-width: 1024px)')
       <RouterLink class="bigLink marginSmall" to="/"><h2>Home</h2></RouterLink>
       <RouterLink class="bigLink marginSmall" to="/about"><h2>About</h2></RouterLink>
       <RouterLink class="bigLink marginSmall" to="/index"><h2>Index</h2></RouterLink>
+      <RouterLink class="bigLink marginSmall" to="/support"><h2>Support</h2></RouterLink>
       <RouterLink class="bigLink marginSmall" to="/guides"><h2>PRK Guides</h2></RouterLink>
     </div>
     <div v-else class="menuIcon"><h1 @click="store.change()">☰</h1></div>
@@ -26,6 +27,9 @@ const isLargeScreen = useMediaQuery('(min-width: 1024px)')
       >
       <RouterLink class="bigLink marginSmall" to="/index" @click="store.change()"
         ><h2>Index</h2></RouterLink
+      >
+      <RouterLink class="bigLink marginSmall" to="/support" @click="store.change()"
+        ><h2>Support</h2></RouterLink
       >
       <RouterLink class="bigLink marginSmall" to="/guides" @click="store.change()"
         ><h2>PRK Guides</h2></RouterLink

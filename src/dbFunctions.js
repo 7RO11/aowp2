@@ -192,6 +192,21 @@ export function getProjectRK() {
   return filteredDb
 }
 
+export function getIndex() {
+  // returns a copy of the db. where items have 2 versions pick the post rebalance version
+  let filteredDb = []
+  for (const item of itemDb) {
+    if (!item.isMultiplePatches) {
+      filteredDb.push(item)
+      continue
+    }
+    if (item.isRebalance) {
+      filteredDb.push(item)
+    }
+  }
+  return filteredDb
+}
+
 export function getItem(id, isRebalance = true) {
   // returns a single item object from id. picks the post rebalance version first if 2 are filtered
   let itemObject
