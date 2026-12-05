@@ -1472,6 +1472,1944 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
     </tbody>
   </table>
+  <h3>Agent Weapon Support</h3>
+  <p>FP Trader wrangle transfers are not included. FP Soldier's "Total Focus" is included.</p>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>1.6</td>
+        <td>1 major (FP), 1 minor (FP)</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>2.5</td>
+        <td>1 major (FP)</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>2</td>
+        <td>1 major (FP)</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>2.5</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>2.8</td>
+        <td>2 major (FP), 1 minor (FP)</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>1.5</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>2.5</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>3</td>
+        <td>2 minor (FP)</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>Artillery</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>2</td>
+        <td>1 minor (FP)</td>
+        <td>None</td>
+        <td>1 major</td>
+        <td>None</td>
+        <td>Artillery</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>1.6</td>
+        <td>1 major (FP), 1 minor (FP)</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>Artillery</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>1.8</td>
+        <td>2 major (FP), 1 minor (FP)</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>Artillery</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>2.5</td>
+        <td>1 major (FP), 1 minor (FP)</td>
+        <td>1 minor</td>
+        <td>None</td>
+        <td>None</td>
+        <td>Artillery</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>1.3</td>
+        <td>1 major, 1 minor (FP)</td>
+        <td>1 major, 2 minor</td>
+        <td>None</td>
+        <td>1 major</td>
+        <td>Artillery</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>3.2</td>
+        <td>1 minor (FP)</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>Artillery</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>2.5</td>
+        <td>2 minor (FP)</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>Artillery</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Bureaucrat Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Doctor Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Enforcer Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Engineer Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Fixer Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Keeper Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Martial Artist Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Meta-Physicist Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Nano-Technician Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Shade Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Soldier Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3>Trader Weapon Support</h3>
+  <table>
+    <tbody>
+      <tr>
+        <th>Weapon Type</th>
+        <th>Skill Factor</th>
+        <th>Program Upgrades</th>
+        <th>SL Perk Lines</th>
+        <th>AI Perk Lines</th>
+        <th>Research Perk Lines</th>
+        <th>Symbiants</th>
+      </tr>
+      <tr>
+        <td>1 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Blunt</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>1 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>2 Handed Edged</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Martial Arts</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Melee Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Piercing</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Assault Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Bow</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Grenade</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Pistol</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Ranged Energy</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Rifle</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Shotgun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+      <tr>
+        <td>Sub-Machine Gun</td>
+        <td>4</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+        <td>None</td>
+      </tr>
+    </tbody>
+  </table>
 </template>
 
 <style scoped>
