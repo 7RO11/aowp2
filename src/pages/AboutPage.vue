@@ -16,7 +16,8 @@ import NavBar from '@/components/NavBar.vue'
   <p>
     Almost all the data on this website is provided by
     <a href="https://prk.tinkeringidiot.com/items" target="blank">TinkerTools</a>,
-    <a href="https://auno.org/" target="blank">Auno</a> and
+    <a href="https://auno.org/" target="blank">Auno</a>,
+    <a href="https://anarchy.at/" target="blank">Nidd's PRK Web Tools</a> and
     <a href="https://www.ao-universe.com/guides/classic-ao" target="blank">AO-Universe</a> They are
     fantastic websites, you should visit them if you want to learn more about Anarchy Online.
   </p>

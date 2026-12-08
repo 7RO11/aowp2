@@ -35,4 +35,8 @@ export const store = reactive({
   setAimedShot() {
     this.specials.isAimedShot = !this.specials.isAimedShot
   },
+  preferredDb: 'tinker',
+  setDb(dbName) {
+    this.preferredDb = dbName
+  },
 })

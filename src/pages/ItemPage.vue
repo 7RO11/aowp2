@@ -1,5 +1,8 @@
 <script setup>
+import GGLink from '@/components/GGLink.vue'
 import NavBar from '@/components/NavBar.vue'
+import PortalLink from '@/components/PortalLink.vue'
+import TinkerLink from '@/components/TinkerLink.vue'
 import {
   extractSpecials,
   getItem,
@@ -220,19 +223,19 @@ watch(
       <tr v-if="!item.isRebalance">
         <td>TinkerTools PRK</td>
         <td>
-          <a :href="`https://prk.tinkeringidiot.com/items/${item.id}`" target="blank"
-            >TinkerTools Item Page</a
-          >
+          <TinkerLink :id="item.id" />
+        </td>
+      </tr>
+      <tr v-if="!item.isRebalance">
+        <td>PRK.gg</td>
+        <td>
+          <GGLink :id="item.id" />
         </td>
       </tr>
       <tr v-if="!item.isRebalance">
         <td>Project Rubi-ka Portal</td>
         <td>
-          <a
-            :href="`https://portal.project-rk.com/Servers/ItemDetail/ithaca/${item.id}`"
-            target="blank"
-            >Portal Item Page</a
-          >
+          <PortalLink :id="item.id" />
           (requires sign-in)
         </td>
       </tr>
