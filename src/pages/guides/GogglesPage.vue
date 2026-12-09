@@ -1,5 +1,6 @@
 <script setup>
 import GuideFooter from '@/components/GuideFooter.vue'
+import IngredientsList from '@/components/IngredientsList.vue'
 import LinkDropdown from '@/components/LinkDropdown.vue'
 import LinkSelector from '@/components/LinkSelector.vue'
 import NavBar from '@/components/NavBar.vue'
@@ -25,6 +26,31 @@ if (store.preferredDb === 'tinker') {
     won't need anything from the Subway, however everything needed to craft this piece can be found
     in Fair Trade. You'll want to set aside at least 5,000 credits to make this and expect to shop
     around for low QL parts.
+  </p>
+  <h2>Ingredients List</h2>
+  <IngredientsList
+    :firstId="137189"
+    :secondId="29738"
+    :thirdId="156020"
+    :fourthId="154908"
+    :fifthId="150918"
+    :firstSrc="`targetingScope`"
+    :secondSrc="`nightVisionGoggles`"
+    :thirdSrc="`bioAnalyzingComputer`"
+    :fourthSrc="`xu11Serum`"
+    :fifthSrc="`nanoCircuitryWire`"
+    :first="`Targeting Scope`"
+    :second="`Night Vision Goggles`"
+    :third="`Bio Analyzing Computer`"
+    :fourth="`XU-11 Serum`"
+    :fifth="`Nano Circuitry Wire`"
+  />
+  <p>
+    Following the magazine, you'll need to buy a
+    <LinkSelector :id="137189" :name="`Targeting Scope`" /> from Ranged Weapons Components in the
+    tradeskill department. Then you'll need a
+    <LinkSelector :id="29738" :name="`Night Vision Goggles`" /> from Basic Tools in the main store
+    room.
   </p>
   <h2>Step 1:</h2>
   <TradeskillComponent

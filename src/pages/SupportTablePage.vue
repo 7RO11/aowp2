@@ -1636,7 +1636,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>1 Handed Blunt</td>
-        <td>4</td>
+        <td>3.2</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1672,7 +1672,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>Martial Arts</td>
-        <td>4</td>
+        <td>2.8</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1695,7 +1695,7 @@ import NavBar from '@/components/NavBar.vue'
         <td>None</td>
         <td>None</td>
         <td>None</td>
-        <td>None</td>
+        <td>Control</td>
       </tr>
       <tr>
         <td>Assault Rifle</td>
@@ -1726,12 +1726,12 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>Pistol</td>
-        <td>4</td>
+        <td>1.6</td>
+        <td>1 minor</td>
+        <td>1 major</td>
         <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
+        <td>1 major, 1 minor</td>
+        <td>Control, Extermination</td>
       </tr>
       <tr>
         <td>Ranged Energy</td>
@@ -1753,7 +1753,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>Shotgun</td>
-        <td>4</td>
+        <td>3.2</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1762,7 +1762,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>Sub-Machine Gun</td>
-        <td>4</td>
+        <td>3.2</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1785,7 +1785,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>1 Handed Blunt</td>
-        <td>4</td>
+        <td>2.4</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1794,7 +1794,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>2 Handed Blunt</td>
-        <td>4</td>
+        <td>3.2</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1803,7 +1803,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>1 Handed Edged</td>
-        <td>4</td>
+        <td>2.4</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1812,7 +1812,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>2 Handed Edged</td>
-        <td>4</td>
+        <td>3.2</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1821,16 +1821,16 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>Martial Arts</td>
-        <td>4</td>
+        <td>2.0</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
-        <td>None</td>
-        <td>None</td>
+        <td>1 major</td>
+        <td>Support</td>
       </tr>
       <tr>
         <td>Melee Energy</td>
-        <td>4</td>
+        <td>3.2</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1839,7 +1839,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>Piercing</td>
-        <td>4</td>
+        <td>2.4</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1862,11 +1862,11 @@ import NavBar from '@/components/NavBar.vue'
         <td>None</td>
         <td>None</td>
         <td>None</td>
-        <td>None</td>
+        <td>Support</td>
       </tr>
       <tr>
         <td>Grenade</td>
-        <td>4</td>
+        <td>3.2</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1875,18 +1875,18 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>Pistol</td>
-        <td>4</td>
+        <td>1.6</td>
+        <td>1 minor</td>
+        <td>1 major</td>
         <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
+        <td>1 major</td>
         <td>None</td>
       </tr>
       <tr>
         <td>Ranged Energy</td>
-        <td>4</td>
+        <td>4.0</td>
         <td>None</td>
-        <td>None</td>
+        <td>1 major</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1902,16 +1902,16 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>Shotgun</td>
-        <td>4</td>
+        <td>2.4</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
-        <td>None</td>
+        <td>1 major</td>
         <td>None</td>
       </tr>
       <tr>
         <td>Sub-Machine Gun</td>
-        <td>4</td>
+        <td>3.2</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -1934,70 +1934,70 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>1 Handed Blunt</td>
-        <td>4</td>
+        <td>1</td>
+        <td>1 major, 1 minor</td>
+        <td>1 major</td>
         <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
+        <td>1 major, 1 minor</td>
+        <td>Infantry</td>
       </tr>
       <tr>
         <td>2 Handed Blunt</td>
-        <td>4</td>
+        <td>1.4</td>
+        <td>1 major</td>
+        <td>1 major</td>
         <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
+        <td>1 major, 1 minor</td>
+        <td>Infantry</td>
       </tr>
       <tr>
         <td>1 Handed Edged</td>
-        <td>4</td>
+        <td>1</td>
+        <td>1 major</td>
+        <td>1 major</td>
         <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
+        <td>1 major, 1 minor</td>
+        <td>Infantry</td>
       </tr>
       <tr>
         <td>2 Handed Edged</td>
-        <td>4</td>
+        <td>1</td>
+        <td>1 major</td>
+        <td>1 major</td>
         <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
-        <td>None</td>
+        <td>1 major, 1 minor</td>
+        <td>Infantry</td>
       </tr>
       <tr>
         <td>Martial Arts</td>
-        <td>4</td>
+        <td>1.6</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
-        <td>None</td>
+        <td>Infantry</td>
       </tr>
       <tr>
         <td>Melee Energy</td>
-        <td>4</td>
+        <td>1.8</td>
+        <td>1 major</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
-        <td>None</td>
-        <td>None</td>
+        <td>Infantry</td>
       </tr>
       <tr>
         <td>Piercing</td>
-        <td>4</td>
+        <td>1</td>
+        <td>1 major</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
-        <td>None</td>
-        <td>None</td>
+        <td>Infantry</td>
       </tr>
       <tr>
         <td>Assault Rifle</td>
-        <td>4</td>
+        <td>3.5</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -2011,11 +2011,11 @@ import NavBar from '@/components/NavBar.vue'
         <td>None</td>
         <td>None</td>
         <td>None</td>
-        <td>None</td>
+        <td>Infantry</td>
       </tr>
       <tr>
         <td>Grenade</td>
-        <td>4</td>
+        <td>2.5</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -2024,7 +2024,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>Pistol</td>
-        <td>4</td>
+        <td>3</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -2038,7 +2038,7 @@ import NavBar from '@/components/NavBar.vue'
         <td>None</td>
         <td>None</td>
         <td>None</td>
-        <td>None</td>
+        <td>Infantry</td>
       </tr>
       <tr>
         <td>Rifle</td>
@@ -2047,11 +2047,11 @@ import NavBar from '@/components/NavBar.vue'
         <td>None</td>
         <td>None</td>
         <td>None</td>
-        <td>None</td>
+        <td>Infantry</td>
       </tr>
       <tr>
         <td>Shotgun</td>
-        <td>4</td>
+        <td>2.5</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>
@@ -2060,7 +2060,7 @@ import NavBar from '@/components/NavBar.vue'
       </tr>
       <tr>
         <td>Sub-Machine Gun</td>
-        <td>4</td>
+        <td>2.5</td>
         <td>None</td>
         <td>None</td>
         <td>None</td>

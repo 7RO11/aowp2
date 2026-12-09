@@ -250,21 +250,26 @@ export function filterBySpecial(items, specials, isSpecialFiltered) {
   return filteredDb
 }
 
+const evadeShorthands = {
+  0: 'Evade Close',
+  1: 'Dodge Ranged',
+  2: 'Duck Explosions',
+}
+
 export function parseEvadeShorthand(number) {
   // returns an evade skill based on a number. if its not a single digit, return as is. number is a string
   if (number.length > 1) {
     return number
   }
-  if (number == 0) {
-    return 'Evade close'
-  }
-  if (number == 1) {
-    return 'Dodge Ranged'
-  }
-  if (number == 2) {
-    return 'Duck Explosions'
-  }
-  return false
+  return evadeShorthands[number]
+}
+
+const slotShorthands = {
+  0: 'Right hand, two hander',
+  1: 'Right hand only, one hander',
+  2: 'Left hand only, two hander',
+  3: 'Left hand only, one hander',
+  4: 'Right or left hand',
 }
 
 export function parseSlotShorthand(number) {
@@ -272,22 +277,17 @@ export function parseSlotShorthand(number) {
   if (number.length > 1) {
     return number
   }
-  if (number == 0) {
-    return 'Right hand, two hander'
-  }
-  if (number == 1) {
-    return 'Right hand only, one hander'
-  }
-  if (number == 2) {
-    return 'Left hand only, two hander'
-  }
-  if (number == 3) {
-    return 'Left hand only, one hander'
-  }
-  if (number == 4) {
-    return 'Right or left hand'
-  }
-  return false
+  return slotShorthands[number]
+}
+
+const expactShorthands = {
+  0: 'FR00B',
+  1: 'BASEGAME',
+  2: 'SHADOWLANDS',
+  3: 'ALIEN INVASION',
+  4: 'LOST EDEN',
+  5: 'LEGACY OF THE XAN',
+  6: 'PROJECT RUBI-KA',
 }
 
 export function parseExpacShorthand(number) {
@@ -295,28 +295,11 @@ export function parseExpacShorthand(number) {
   if (number.length > 1) {
     return number
   }
-  if (number == 0) {
-    return 'FR00B'
-  }
-  if (number == 1) {
-    return 'BASEGAME'
-  }
-  if (number == 2) {
-    return 'SHADOWLANDS'
-  }
-  if (number == 3) {
-    return 'ALIEN INVASION'
-  }
-  if (number == 4) {
-    return 'LOST EDEN'
-  }
-  if (number == 5) {
-    return 'LEGACY OF THE XAN'
-  }
-  if (number == 6) {
-    return 'PROJECT RUBI-KA'
-  }
-  return false
+  return expactShorthands[number]
+}
+
+const dropsShorthands = {
+  rsc: 'This is a rollable, shop buyable, common loot pool item.',
 }
 
 export function parseDropsShorthand(string) {
@@ -324,32 +307,30 @@ export function parseDropsShorthand(string) {
   if (string.includes(' ')) {
     return string
   }
-  if (string === 'rsc') {
-    return 'This is a rollable, shop buyable, common loot pool item.'
-  }
-  return false
+  return dropsShorthands[string]
+}
+
+const universeShorthands = {
+  totw: 'Temple of Three Winds Loot Table',
+  steps: 'Steps of Madness',
 }
 
 export function parseUniverseShorthand(string) {
   // returns an string based on a shorthand. if its not found, return as is
-  if (string === 'totw') {
-    return 'Temple of Three Winds Loot Table'
-  }
-  if (string === 'steps') {
-    return 'Steps of Madness'
+  if (universeShorthands[string]) {
+    return universeShorthands[string]
   }
   return string
 }
 
+const universeLinks = {
+  totw: 'classic-ao/location-guides-5/temple-of-three-winds-loot-table',
+  steps: 'classic-ao/encounter-guides-3/low-level-encounter/steps-of-madness',
+}
+
 export function universeIntoLink(string) {
   // returns the end of a link based on a shorthand
-  if (string === 'totw') {
-    return 'classic-ao/location-guides-5/temple-of-three-winds-loot-table'
-  }
-  if (string === 'steps') {
-    return 'classic-ao/encounter-guides-3/low-level-encounter/steps-of-madness'
-  }
-  return ''
+  return universeLinks[string]
 }
 
 export function extractSpecials(skillChecks, attackTime, rechargeTime, fullAutoCycle, burstCycle) {
